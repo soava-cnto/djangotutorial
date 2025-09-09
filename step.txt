@@ -1,0 +1,17 @@
+python3 --version
+
+python3 -m venv venv
+source venv/bin/activate
+
+pip install --upgrade pip
+pip install django
+
+Sauvegarder les dépendances
+pip freeze > requirements.txt
+
+
+Créer ton projet Django
+django-admin startproject mysite .
+
+Lancer le serveur
+python manage.py runserver
