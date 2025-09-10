@@ -15,3 +15,5 @@ django-admin startproject mysite .
 
 Lancer le serveur
 python manage.py runserver
+
+*2025wxcvbn
